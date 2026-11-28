@@ -8,7 +8,7 @@
   --manager-img-aspect: 4 / 5;       /* 4 / 5 portrait, 1 / 1 square, 3 / 2 landscape */
   --manager-img-fit: cover;          /* cover crops to fill, contain shows the whole photo */
   --manager-img-position: center;    /* crop focus: center, top, center 20%, 30% 40% */
-  --manager-img-radius: 8px;         /* 0 square, 8px rounded, 50% circle (use with aspect 1 / 1) */
+  --manager-img-radius: 50%;         /* 0 square, 8px rounded, 50% circle (use with aspect 1 / 1) */
   --manager-img-border: 0 solid transparent;  /* e.g. 4px solid var(--club-secondary) */
   --manager-img-shadow: none;        /* e.g. 0 8px 24px rgb(0 0 0 / 0.2) */
   --manager-img-filter: none;        /* e.g. grayscale(1), sepia(0.3), brightness(1.05) */

@@ -12,11 +12,17 @@
   --club-on-primary: #ffffff;   /* text on the top bar (use a dark color if primary is light) */
 
   /* Background photo */
-  --season-bg: url('../images/season-bg.svg');
-  --season-bg-opacity: 0.15;
+  --season-bg: url('../images/Rhyl_1879_logo.png');
+  --season-bg-opacity: 0.2;
+  --season-bg-position: center;
+  --season-bg-size: 40%;
   /* --season-bg-size: cover; */
-  /* --season-bg-position: center; */
   /* --season-bg-filter: none; */
+}
+
+.table-finish-s1{
+  width: 750px;
+  height: 500px;
 }
 
 .season-2 {

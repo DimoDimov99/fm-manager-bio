@@ -40,7 +40,7 @@
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
 body { margin: 0; overflow-wrap: break-word; background: var(--bg); color: var(--text); font: 1rem/1.6 var(--font-body); }
-img { max-width: 100%; height: auto; display: block; }
+img { max-width: 100%; height: auto; display: block;}
 a { color: inherit; }
 :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
 .wrap { max-width: var(--max); margin: 0 auto; padding: 0 1.25rem; }
@@ -66,8 +66,8 @@ section + section { margin-top: 3rem; }
 /* Bio */
 .bio { display: grid; gap: 2rem; align-items: start; }
 @media (min-width: 700px) { .bio { grid-template-columns: 1fr 18rem; } .bio figure { order: 2; } }
-figure { margin: 0; }
-figure img { border-radius: var(--radius); width: 100%; }
+figure { margin: 10; }
+figure img { border-radius: var(--radius); width: 50%; }
 figcaption { font-size: .875rem; color: var(--muted); margin-top: .5rem; }
 
 /* Season list */
